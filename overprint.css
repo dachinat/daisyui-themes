@@ -1,0 +1,35 @@
+/*! Overprint Night by Vincent Koc | MIT | https://github.com/vincentkoc/overprint */
+@plugin "daisyui/theme" {
+  name: "overprint";
+  default: false;
+  prefersdark: false;
+  color-scheme: "dark";
+  --color-base-100: #100d16;
+  --color-base-200: #1b1722;
+  --color-base-300: #26212f;
+  --color-base-content: #f4f0f5;
+  --color-primary: #dfbbfb;
+  --color-primary-content: #201029;
+  --color-secondary: #85cdc7;
+  --color-secondary-content: #100d16;
+  --color-accent: #ff9e64;
+  --color-accent-content: #100d16;
+  --color-neutral: #3c3446;
+  --color-neutral-content: #f4f0f5;
+  --color-info: #7aa2f7;
+  --color-info-content: #100d16;
+  --color-success: #9ece6a;
+  --color-success-content: #100d16;
+  --color-warning: #e0af68;
+  --color-warning-content: #100d16;
+  --color-error: #ffa4b2;
+  --color-error-content: #100d16;
+  --radius-selector: .25rem;
+  --radius-field: .25rem;
+  --radius-box: .5rem;
+  --size-selector: .25rem;
+  --size-field: .25rem;
+  --border: 1px;
+  --depth: 0;
+  --noise: 0;
+}
